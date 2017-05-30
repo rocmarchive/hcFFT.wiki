@@ -55,3 +55,7 @@ To Know more about ROCM  refer https://github.com/RadeonOpenCompute/ROCm/blob/ma
   ``chmod +x build.sh && ./build.sh``
         
 build.sh execution builds the library and generates a debian under build directory.
+
+### c. Install CPU based FFTW3 library ###
+
+  ``sudo apt-get install libblas-dev``
