@@ -58,4 +58,4 @@ build.sh execution builds the library and generates a debian under build directo
 
 ### c. Install CPU based FFTW3 library ###
 
-  ``sudo apt-get install libblas-dev``
+  ``sudo apt-get install fftw3 fftw3-dev pkg-config``
