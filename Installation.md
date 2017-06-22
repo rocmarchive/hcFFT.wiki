@@ -44,9 +44,9 @@ To Know more about ROCM  refer https://github.com/RadeonOpenCompute/ROCm/blob/ma
 
 ### a. Install using Prebuilt debian ###
 
-  ``wget https://github.com/ROCmSoftwarePlatform/hcFFT/blob/master/pre-builds/hcfft-master-51076a2-Linux.deb``
+  ``wget https://github.com/ROCmSoftwarePlatform/hcFFT/blob/master/pre-builds/hcfft-master-87a37f5-Linux.deb``
         
-  ``sudo dpkg -i hcfft-master-51076a2-Linux.deb``
+  ``sudo dpkg -i hcfft-master-87a37f5-Linux.deb``
 
 ### b. Build debian from source ###
     
